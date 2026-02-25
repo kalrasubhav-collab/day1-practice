@@ -1,1 +1,2 @@
 My first terminal file
+Learning Git on Day 2

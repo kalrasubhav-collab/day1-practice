@@ -1,0 +1,1 @@
+#confusing thing today was navigating across terminal and VSCode. I figured it out!
